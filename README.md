@@ -15,7 +15,7 @@ affirmation at a time.
    each paired with its scripture reference, synced to a gentle ambient audio
    swell.
 
-## Tech
+## Tech.
 
 - [Vite](https://vitejs.dev/) — dev server and build
 - [Three.js](https://threejs.org/) — WebGL scene (particles, orbs, camera)
