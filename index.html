@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" class="lock-scroll">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <title>A Quiet Return — Affirmation Journey</title>
+    <meta name="description" content="A gentle, ambient affirmation journey in soft pink cloud light." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Loading screen: visible immediately, no JS flash -->
+    <div id="loading-screen" class="screen is-visible" role="status" aria-live="polite">
+      <div class="loading-mark" aria-hidden="true"></div>
+      <p class="loading-label">Settling in<span class="dots">&hellip;</span></p>
+      <div class="loading-bar-track">
+        <div id="loading-bar" class="loading-bar"></div>
+      </div>
+      <p id="loading-percent" class="loading-percent">0%</p>
+    </div>
+
+    <!-- Intro screen -->
+    <div id="intro-screen" class="screen intro-screen" inert>
+      <div class="intro-grid">
+        <div class="intro-left">
+          <p class="intro-eyebrow">THE POWER OF <span class="eyebrow-pill">AFFIRMATIONS</span></p>
+          <p class="intro-copy">
+            Affirmations are positive statements that can help you to challenge and
+            overcome self-sabotaging and negative thoughts. When you repeat them
+            often, and believe in them, you can start to make positive changes.
+          </p>
+        </div>
+        <div class="intro-right">
+          <ol class="intro-steps">
+            <li><span class="step-badge">01</span><span class="step-text">Relax your mind.</span></li>
+            <li><span class="step-badge">02</span><span class="step-text">Focus on your breathing.</span></li>
+            <li><span class="step-badge">03</span><span class="step-text">Repeat the affirmations.</span></li>
+          </ol>
+          <button id="begin-btn" class="begin-btn" type="button">
+            <span>Begin experience</span>
+            <span class="begin-btn-icon" aria-hidden="true">&#8250;</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Full-screen 3D experience -->
+    <section id="experience-section" class="experience-section">
+      <canvas id="webgl" aria-hidden="true"></canvas>
+      <div class="affirmation-wrap">
+        <p id="affirmation-text" class="affirmation-text" aria-live="polite" aria-atomic="true"></p>
+        <p id="affirmation-ref" class="affirmation-ref"></p>
+      </div>
+      <button id="mute-btn" class="mute-btn" type="button" aria-pressed="false" aria-label="Mute ambient audio">
+        &#128266;
+      </button>
+    </section>
+
+    <!-- Mobile landscape guard -->
+    <div id="orientation-overlay" class="orientation-overlay" role="alert">
+      <div class="rotate-icon" aria-hidden="true">&#8635;</div>
+      <p>Please rotate your device to portrait mode for the best experience.</p>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
